@@ -1,4 +1,5 @@
 import { Send } from 'lucide-react';
+import { Link } from '@tanstack/react-router';
 
 interface WelcomeScreenProps {
   input: string;
@@ -47,6 +48,12 @@ export const WelcomeScreen = ({
           </button>
         </div>
       </form>
+      <Link
+        to="/smoke-break"
+        className="inline-block mt-6 text-sm font-semibold text-orange-400 transition-colors hover:text-orange-300"
+      >
+        🚬 Play the Cigarette Tycoon “Smoke Break” demo →
+      </Link>
     </div>
   </div>
 ); 
