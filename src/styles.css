@@ -15,6 +15,48 @@ code {
     monospace;
 }
 
+/* ---- Cigarette Tycoon: Smoke Break prototype ---- */
+@keyframes belt-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-56px);
+  }
+}
+
+.belt-track {
+  animation-name: belt-scroll;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+@keyframes ember-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 6px 2px rgba(249, 115, 22, 0.7);
+    opacity: 0.9;
+  }
+  50% {
+    box-shadow: 0 0 12px 5px rgba(239, 68, 68, 0.9);
+    opacity: 1;
+  }
+}
+
+.ember-glow {
+  animation: ember-pulse 1.1s ease-in-out infinite;
+}
+
+.break-vignette {
+  background: radial-gradient(
+    circle at center,
+    rgba(20, 16, 12, 0.4) 0%,
+    rgba(0, 0, 0, 0.88) 80%
+  );
+  backdrop-filter: blur(2px);
+}
+
 /* Custom scrollbar styles */
 ::-webkit-scrollbar {
   width: 8px;
